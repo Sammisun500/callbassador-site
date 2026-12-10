@@ -38,7 +38,7 @@
 
 <label>Your name *<input name="name" id="onb-name" required autocomplete="name" placeholder="e.g., Mike Miller"></label>
 <label>Business name (as callers should hear it) *<input name="business" id="onb-business" required autocomplete="organization" placeholder="e.g., Sample Plumbing &amp; Heating"></label>
-<label>Mobile phone (for urgent lead texts &amp; demo link) *<input name="phone" id="onb-phone" type="tel" required autocomplete="tel" placeholder="(610) 555-0147"></label>
+<label>Mobile phone (for urgent lead alerts &amp; demo link) *<input name="phone" id="onb-phone" type="tel" required autocomplete="tel" placeholder="(610) 555-0147"></label>
 <label>Email *<input name="email" id="onb-email" type="email" required autocomplete="email" placeholder="owner@example.com"></label>
 <label>Trade *<select name="trade" id="onb-trade" required><option value="">Choose…</option><option value="Plumbing">Plumbing</option><option value="HVAC">HVAC</option><option value="Electrical">Electrical</option><option value="Roofing">Roofing</option><option value="Landscaping">Landscaping</option><option value="General contracting">General contracting</option><option value="Cleaning / maid / janitorial">Cleaning / maid / janitorial</option><option value="Other home services">Other home services</option></select></label>
 <label>Plan<select name="plan" id="onb-plan"><option value="Pro — $99/mo (Year-end special · 400 min, 24/7)" selected>Pro — $99/mo for 3 paid months (14-day free trial)</option><option value="Starter — $79/mo (14-day free trial)">Starter — $79/mo (14-day free trial)</option><option value="Pro — $149/mo (14-day free trial)">Pro — $149/mo (14-day free trial)</option><option value="Crew — $249/mo (14-day free trial)">Crew — $249/mo (14-day free trial)</option><option value="Just hear a free custom demo first">Just hear a free custom demo first</option></select><span class="field-hint">Haven't activated your 14-day free trial card checkout yet? <a id="onb-stripe-trial-link" href="https://buy.stripe.com/00waEXbTG6AacLs05j1Jm01" target="_blank" rel="noopener" style="color:var(--navy);font-weight:700;text-decoration:underline">Start 14-day free trial on Stripe ($0.00 due today) &rarr;</a></span></label>
@@ -80,7 +80,7 @@
 
 <label>8a. What counts as an emergency for you?<input name="emergency_rules" type="text" placeholder="e.g., Active water leak, no heat in winter, sewer backup — text me immediately"></label>
 <label>8b. How should Sami handle emergencies?<select name="emergency_action">
-  <option value="Flag as urgent &amp; text my cell immediately (Recommended)" selected>Flag as urgent &amp; text my cell immediately (Recommended)</option>
+  <option value="Flag as urgent &amp; alert me immediately (Recommended)" selected>Flag as urgent &amp; alert me immediately (Recommended)</option>
   <option value="Warm-transfer emergency callers directly to my cell">Warm-transfer emergency callers directly to my cell</option>
   <option value="Take details for first-thing morning callback">Take details for first-thing morning callback</option>
 </select></label>
@@ -98,7 +98,7 @@
   <option value="Housecall Pro">Housecall Pro</option>
   <option value="ServiceTitan">ServiceTitan</option>
   <option value="Outlook / Apple Calendar">Outlook / Apple Calendar</option>
-  <option value="None — just text &amp; email me every call summary">None — just text &amp; email me every call summary</option>
+  <option value="None — just email me every call summary">None — just email me every call summary</option>
 </select></label>
 <label>12. Best time for your 15-minute Go-Live &amp; Test Call with Samantha<select name="best_time">
   <option value="Morning (8am–12pm)">Morning (8am–12pm)</option>
