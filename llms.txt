@@ -2,7 +2,7 @@
 > Done-for-you AI receptionist for home-service businesses (plumbers, HVAC, electricians, roofers, landscapers & lawn care, tree services, painters, general contractors & remodelers, handymen, pest control, cleaning companies (residential & commercial cleaning, maid services, janitorial), garage door, pool & spa, gutters, flooring, pressure washing, snow removal, junk removal, movers) across the United States (set up remotely). Operated by Callbassador LLC, 64 E Uwchlan Ave, Suite 241, Exton, PA 19341. Tagline: "Catch every call. Catch every job."
 
 ## What it does
-- Answers inbound calls and texts 24/7, answers FAQs, flags emergencies, takes the caller's details and texts the owner a summary. Appointment booking (Google Calendar; Jobber planned) is on Pro and Crew plans only.
+- Answers inbound calls 24/7, answers FAQs, flags emergencies, takes the caller's details and sends the owner a summary. Appointment booking (Google Calendar; Jobber planned) is on Pro and Crew plans only.
 - Inbound only: never makes outbound sales calls or robocalls.
 - Every call opens with a recording notice (all-party-consent compliance).
 - Setup is done for the business; they forward calls to their Callbassador number.
@@ -11,7 +11,7 @@
 - Starter $79: 150 minutes
 - Pro $149: 400 minutes + booking
 - Crew $249: 800 minutes
-- Pricing: Starter $79/mo, Pro $149/mo, Crew $249/mo. 14-day free trial, free custom setup, cancel anytime. Start: https://callbassador.com/#demo
+- Pricing: Starter $79/mo, Pro $149/mo, Crew $249/mo. Year-end special: Pro is $99/mo for the first 3 paid months, then $149/mo, for Pro sign-ups through 11:59 PM ET, December 31, 2026. 14-day free trial, free custom setup, cancel anytime. Start: https://callbassador.com/#demo
 - 14-day free trial + free custom setup ($0.00 due today · cancel anytime) and free live custom demo; no contracts.
 
 ## Best for
